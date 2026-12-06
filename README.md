@@ -2,6 +2,10 @@
 
 A native Windows x64 filter plugin (`.cpm`) for **Clip Studio Paint EX** that adds Photoshop-style per-channel **Hue / Saturation / Luminosity** adjustments (`Master`, `Reds`, `Yellows`, `Greens`, `Cyans`, `Blues`, `Magentas`) with draggable hue-range and falloff handles.
 
+| Before (`Hue: 0`) | After (`Yellows: Hue -68`) |
+| :---: | :---: |
+| ![Before](docs/preview_before.jpg) | ![After](docs/preview_after.jpg) |
+
 > **Requirements & Limitations**
 > - **Clip Studio Paint EX on Windows 10/11 (64-bit)** only.
 > - **Not supported** on Clip Studio Paint PRO (Celsys disables `.cpm` plugin loading in PRO), macOS, iPad, or Android.
