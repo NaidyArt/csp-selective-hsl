@@ -1,0 +1,19 @@
+# Build outputs and release archives
+build/
+release/
+
+# Proprietary Celsys Filter Plug-in SDK (download separately from Celsys)
+sdk/
+FilterPlugIn*.zip
+
+# Local prototypes / archive
+archive/
+
+# IDE / OS metadata
+.vs/
+*.user
+*.suo
+*.pdb
+*.ilk
+.DS_Store
+Thumbs.db
